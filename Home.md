@@ -1,3 +1,3 @@
-[[Versioning Rules](Versioning)
+[Versioning Rules](Versioning)
 
 
