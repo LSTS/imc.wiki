@@ -70,3 +70,4 @@ in this category are the following changes:
 - Changes to documentation strings
 - Addition of documentation tags and attributes
 - Changes to the message attribute *flags*, *source*
+- Whitespace addition or removal
