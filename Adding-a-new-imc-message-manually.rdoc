@@ -1,4 +1,3 @@
-==Adding a new imc message manually
 
 First of all you need to check the current *master* imc message number, after that create a new branch.
 Then you will need to open the *IMC.xml* and edit the file on the bottom adding a new message.
