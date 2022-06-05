@@ -7,5 +7,5 @@ The *build.xml* will check if your insertion is correct.
 You will only need to run:
     make
 
-p.s: If your modified imc is ready to test, send your local imc folder to the dune home folder and run on your terminal this command:
+p.s: If your modified imc is ready to test, send your local imc folder to the dune build folder and run on your terminal this command:
     make imc
